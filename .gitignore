@@ -1,0 +1,25 @@
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.so
+*.out
+app
+backend/app
+
+# CMake / build dirs
+build/
+cmake-build-*/
+
+# Environment
+.env
+*.env
+!.env.example
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
